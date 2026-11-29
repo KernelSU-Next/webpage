@@ -491,5 +491,13 @@
         "kernel_name": "android_kernel_samsung_exynos990",
         "kernel_link": "https://github.com/Android-Artisan/android_kernel_samsung_exynos990",
         "devices": "Samsung Galaxy S20 Family (Exynos 990, SM-G98x, SM-G780F)"
+    },
+    {
+        "maintainer": "rebeeh",
+        "img": "https://avatars.githubusercontent.com/rebeeh?v=4",
+        "maintainer_link": "https://github.com/rebeeh",
+        "kernel_name": "A21s-KernelSU-Next",
+        "kernel_link": "https://github.com/rebeeh/A21s-KernelSU-Next",
+        "devices": "Samsung Galaxy A21s (SM-A217F, SM-A217M, SM-A217N) | Exynos 850"
     }
 ]
