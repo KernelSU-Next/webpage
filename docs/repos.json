@@ -491,5 +491,13 @@
         "kernel_name": "android_kernel_samsung_exynos990",
         "kernel_link": "https://github.com/Android-Artisan/android_kernel_samsung_exynos990",
         "devices": "Samsung Galaxy S20 Family (Exynos 990, SM-G98x, SM-G780F)"
+    },
+    {
+        "maintainer": "nXtCyberNet",
+        "img": "https://avatars.githubusercontent.com/u/86916212?v=4",
+        "maintainer_link": "https://github.com/nXtCyberNet",
+        "kernel_name": "FogosKSU",
+        "kernel_link": "https://github.com/nXtCyberNet/FogosKSU",
+        "devices": "Motorola moto g45 5G (fogos, SM6375)"
     }
 ]
