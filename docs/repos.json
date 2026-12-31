@@ -491,5 +491,21 @@
         "kernel_name": "android_kernel_samsung_exynos990",
         "kernel_link": "https://github.com/Android-Artisan/android_kernel_samsung_exynos990",
         "devices": "Samsung Galaxy S20 Family (Exynos 990, SM-G98x, SM-G780F)"
+    },
+    {
+        "maintainer": "URFAVF3MBOY",
+        "img": "https://avatars.githubusercontent.com/URFAVF3MBOY?v=4",
+        "maintainer_link": "https://github.com/URFAVF3MBOY",
+        "kernel_name": "hollywood-kernelsu-next",
+        "kernel_link": "https://github.com/URFAVF3MBOY/hollywood-kernelsu-next",
+        "devices": "Meta Quest 2 (hollywood)"
+    },
+    {
+        "maintainer": "URFAVF3MBOY",
+        "img": "https://avatars.githubusercontent.com/URFAVF3MBOY?v=4",
+        "maintainer_link": "https://github.com/URFAVF3MBOY",
+        "kernel_name": "monterey-kernelsu-next",
+        "kernel_link": "https://github.com/URFAVF3MBOY/monterey-kernelsu-next",
+        "devices": "Oculus Quest 1 (monterey)"
     }
 ]
